@@ -1,0 +1,102 @@
+Linea de tiempo de la prueba (segundos desde el inicio de cada tramo)
+
+   0.0 s  SUBTITULO: (I shouldn't sneak in!)
+   2.1 s  (subtitulo borrado)
+   0.0 s  sonido DING_DONG
+   5.0 s  SUBTITULO: >Who is it?
+   7.0 s  SUBTITULO: Pizza delivery!
+   9.1 s  SUBTITULO: >Oh! Could you please wait inside? I will get the money from upstairs. Come on in...
+  13.1 s  animacion DoorOpen de MAIN_DOOR
+  13.1 s  sonido DOOR_OPEN
+  13.2 s  (subtitulo borrado)
+  13.3 s  animacion DoorClose de MAIN_DOOR
+  13.3 s  SUBTITULO: (Better place the pizza on the table)
+  15.3 s  sonido DOOR_CLOSE
+   0.0 s  objeto PIZZA_ON_HAND -> apagado
+   0.0 s  objeto PIZZA_BOX -> ENCENDIDO
+   0.0 s  sonido PIZZA_PLACE
+   0.0 s  (subtitulo borrado)
+  10.0 s  objeto ELECTRICITY -> apagado
+  20.0 s  objeto CORPSE_OF_MIA -> ENCENDIDO
+  20.0 s  sonido SHOT
+  25.0 s  SUBTITULO: Mam! Is everything OK up there!?
+  30.0 s  (subtitulo borrado)
+  30.2 s  SUBTITULO: (Its too dark...)
+  30.2 s  objeto CANDLE_ON_TABLE -> apagado
+  30.2 s  objeto CANDLE_WITH_PLAYER -> ENCENDIDO
+  30.2 s  objeto BLOCK1 -> apagado
+  30.2 s  sonido CANDLE
+  30.2 s  (subtitulo borrado)
+  30.2 s  objeto PIZZA_OPENED -> ENCENDIDO
+  30.2 s  objeto PIZZA_BOX -> apagado
+  30.2 s  sonido BUILD_UP
+  34.3 s  SUBTITULO: HOLY... I GOTTA GET THE FUCK OUT OF HERE!!!
+  41.2 s  (subtitulo borrado)
+  41.4 s  SUBTITULO: (THE... PIZZA...!???)
+  46.3 s  sonido CELL_RING (en bucle)
+  46.3 s  sonido VIBRATION (en bucle)
+  46.4 s  (subtitulo borrado)
+  46.5 s  SUBTITULO: (Its from upstairs!)
+  49.5 s  (subtitulo borrado)
+   0.0 s  detener sonido CELL_RING
+   0.0 s  detener sonido VIBRATION
+   0.0 s  gravedad de CELL_PHONE_BODY -> si
+   0.0 s  objeto CELL_PHONE -> apagado
+   0.0 s  sonido BODY_FALL
+   4.9 s  sonido CELL_ANSWER
+   5.0 s  SUBTITULO: >Hello?... Annie?...
+   7.0 s  SUBTITULO: HELP ME!!!
+   9.1 s  SUBTITULO: >Hello? Who is this?
+  11.2 s  SUBTITULO: Help!.. I am trapped in this house!!!!..
+  14.2 s  SUBTITULO: >What house? Who are you? Where is Annie?
+  17.3 s  SUBTITULO: GET ME THE FUCK OUT OF HERE!!!
+  19.3 s  SUBTITULO: >What the.. Calm down, are you in the house? I'm coming.. Is Annie there?
+  23.4 s  SUBTITULO: I.. can't... talk about that right now...
+  26.4 s  SUBTITULO: >I'll be there in a couple of seconds. You've got some explaining to do!
+  30.5 s  SUBTITULO: 'CALL ENDED'
+  33.5 s  (subtitulo borrado)
+  38.4 s  objeto JEEP -> ENCENDIDO
+   0.0 s  objeto MIA_CORPSE -> apagado
+   0.0 s  sonido KNOCK
+   0.0 s  SUBTITULO: >Who is this?
+   2.1 s  SUBTITULO: I'm a delivery boy. Please let me out!!!
+   4.1 s  SUBTITULO: >Where is Annie?
+   8.1 s  SUBTITULO: She.. She is dead!
+  10.2 s  SUBTITULO: >WHAT?
+  12.3 s  SUBTITULO: Her body.. is.. floating..
+  14.3 s  SUBTITULO: >What are you? nuts?? I'm calling the cops!
+  17.4 s  SUBTITULO: Sir.. please listen..
+  19.4 s  SUBTITULO: >Open this door!
+  21.5 s  SUBTITULO: I can't! Its locked!
+  23.5 s  SUBTITULO: >You are in a lot of trouble...
+  25.6 s  SUBTITULO: LISTEN TO ME YOU ASS!!!! I WANT TO GET THE FUCK OUT OF HERE AND I DON'T KNOW WHAT'S GOING ON
+  30.6 s  SUBTITULO: ...
+  32.6 s  SUBTITULO: >OK. There will be a key upstairs, on the shelves. Go get it.
+  39.6 s  (subtitulo borrado)
+   0.0 s  objeto JEEP -> apagado
+   0.0 s  objeto PIZZA_PIECES -> ENCENDIDO
+   0.0 s  objeto OPEN_PIZZA -> apagado
+   5.0 s  SUBTITULO: (There is no key in here!)
+  12.0 s  (subtitulo borrado)
+   0.0 s  SUBTITULO: Hey! There is no key there!?
+   4.0 s  (subtitulo borrado)
+   7.1 s  SUBTITULO: Hey! Are you there?
+  11.2 s  (subtitulo borrado)
+  17.1 s  objeto CORPSE_OF_MAN -> ENCENDIDO
+  17.1 s  sonido DOOR_SHOT
+  17.2 s  sonido PSYCHO
+   0.0 s  objeto TV_NOISE -> ENCENDIDO
+  15.0 s  sonido PHONE_RING
+   0.0 s  objeto TV_NOISE -> apagado
+   0.0 s  detener sonido PHONE_RING
+   0.0 s  sonido TURN_AROUND
+   0.0 s  SUBTITULO: TURN AROUND...
+   3.0 s  objeto LURKER -> ENCENDIDO
+   3.0 s  (subtitulo borrado)
+   5.0 s  CARGAR ESCENA Scene2
+   5.2 s  efecto torbellino angulo=220
+   5.2 s  efecto torbellino angulo=0
+   5.2 s  CARGAR ESCENA Scene3
+   5.2 s  CARGAR ESCENA Menu
+   9.2 s  CARGAR ESCENA Scene1
+  15.5 s  CARGAR ESCENA Menu
